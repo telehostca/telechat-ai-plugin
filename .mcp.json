@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "telechat-ai": {
+      "type": "http",
+      "url": "https://mcp.telehost.lat/mcp"
+    }
+  }
+}

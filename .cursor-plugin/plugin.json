@@ -1,0 +1,26 @@
+{
+  "name": "telechat-ai",
+  "displayName": "TeleChat AI",
+  "version": "0.2.0",
+  "description": "Lee tus conversaciones de WhatsApp, Instagram y Facebook, mueve tu embudo y prepara respuestas y presupuestos. Por defecto, nada sale al cliente sin que una persona lo apruebe.",
+  "author": {
+    "name": "TeleHost",
+    "email": "ayuda@telehost.net"
+  },
+  "homepage": "https://ai.telehost.lat",
+  "license": "MIT",
+  "keywords": [
+    "atención al cliente",
+    "ventas",
+    "embudo",
+    "whatsapp",
+    "instagram",
+    "facebook",
+    "prospectos",
+    "presupuestos",
+    "crm"
+  ],
+  "logo": "assets/icon.png",
+  "skills": "skills",
+  "mcpServers": "mcp.json"
+}
