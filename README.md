@@ -20,6 +20,8 @@ Cuando el plugin esté en el catálogo de conectores de Grok Bot, se instala des
 - Términos de servicio: https://ai.telehost.lat/terms
 - Soporte: ayuda@telehost.net
 
+TeleChat AI y TeleHost son marcas de Allspay LLC.
+
 ## Estructura del paquete
 
 - `.cursor-plugin/plugin.json`: manifiesto para el marketplace de Grok Bot y Cursor (`logo` = `assets/icon.png`).
@@ -27,4 +29,4 @@ Cuando el plugin esté en el catálogo de conectores de Grok Bot, se instala des
 - `mcp.json` (Grok Bot y Cursor) y `.mcp.json` (Claude): misma dirección del conector.
 - `skills/`: las tres guías.
 - `assets/`: ícono (`icon.png` 512 px, `icon.svg`, y copias de 256 y 128 px).
-- `LICENSE`: MIT, copyright TeleHost C.A.
+- `LICENSE`: MIT, copyright Allspay LLC.

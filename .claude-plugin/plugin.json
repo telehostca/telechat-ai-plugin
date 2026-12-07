@@ -1,12 +1,12 @@
 {
   "name": "telechat-ai",
   "displayName": "TeleChat AI",
-  "version": "0.2.0",
+  "version": "0.2.1",
   "description": "Lee tus conversaciones de WhatsApp, Instagram y Facebook, mueve tu embudo y prepara respuestas y presupuestos. Por defecto, nada sale al cliente sin que una persona lo apruebe.",
   "author": {
-    "name": "TeleHost",
+    "name": "Allspay LLC",
     "email": "ayuda@telehost.net",
-    "url": "https://telehost.lat"
+    "url": "https://ai.telehost.lat"
   },
   "homepage": "https://ai.telehost.lat",
   "license": "MIT",
